@@ -10,4 +10,4 @@ Para empezar utilizar el cotizador de productos, sólo tienes que hacer lo sigui
 
 Ver demostración en linea: http://facturacionweb.site/cotizador/gratis/
 
-Versión de premium: http://obedalvarado.pw/cotizador-web/
+Versión premium: http://obedalvarado.pw/cotizador-web/
